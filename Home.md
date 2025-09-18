@@ -1,5 +1,8 @@
 # 📂 Introducción
-Este proyecto utiliza el dataset de Alzheimer disponible en Kaggle, el cual contiene información clínica, demográfica y de estilo de vida de pacientes. El objetivo es aplicar técnicas de Machine Learning y Deep Learning para predecir el diagnóstico del paciente a partir de sus características.
+Este proyecto utiliza el dataset de Alzheimer disponible en Kaggle, el cual contiene información clínica, demográfica y de estilo de vida de pacientes.  
+El objetivo es aplicar técnicas de Machine Learning y Deep Learning para predecir el diagnóstico del paciente a partir de sus características.  
+
+Se implementará un pipeline completo que incluye: análisis preliminar, exploración de datos, preprocesamiento, entrenamiento de modelos, validación y prueba con muestras artificiales.
 
 ---
 
@@ -31,8 +34,63 @@ Esto lo convierte en un **problema de clasificación supervisada**, ya que la ta
 ---
 
 ### c. Protocolo de adquisición de datos
-Según la fuente del dataset en Kaggle, los datos provienen de un **estudio clínico de pacientes con factores de riesgo y evaluación cognitiva**. La recopilación incluye historiales médicos, cuestionarios estandarizados (como el **MMSE – Mini-Mental State Examination**) y diagnósticos médicos certificados.  
+Según la fuente del dataset en Kaggle, los datos provienen de un **estudio clínico de pacientes con factores de riesgo y evaluación cognitiva**.  
+La recopilación incluye historiales médicos, cuestionarios estandarizados (como el **MMSE – Mini-Mental State Examination**) y diagnósticos médicos certificados.  
 Se trata de datos recolectados de pacientes en un entorno clínico supervisado.
+
+---
+
+# 2. Análisis exploratorio de datos (EDA)
+
+En esta sección se realizará un análisis exploratorio de datos para entender mejor las características del dataset.  
+
+Se deben incluir:  
+- Distribuciones de variables numéricas y categóricas.  
+- Estadísticos descriptivos (media, mediana, desviación estándar, etc.).  
+- Correlaciones entre variables.  
+- Relación entre variables predictoras y la variable objetivo (`Diagnosis`).  
+
+Cada gráfico debe ir acompañado de una interpretación clara que explique qué información aporta al problema de Machine Learning.
+
+---
+
+# 3. Procesamiento de datos
+
+En esta sección se documentará el preprocesamiento aplicado:  
+
+- Manejo de valores nulos.  
+- Codificación de variables categóricas (One-Hot Encoding, Label Encoding, etc.).  
+- Normalización o estandarización de variables numéricas si aplica.  
+- Reducción de dimensionalidad si es necesaria (ej. PCA).  
+- Creación de un pipeline de preprocesamiento con scikit-learn.  
+
+Finalmente, se dividirán los datos en `X_train`, `X_val` y `X_test` en proporciones justificadas (ejemplo: 70/15/15).
+
+---
+
+# 4. Entrenamiento de modelos
+
+Se entrenarán al menos **tres modelos diferentes**:  
+- k-Nearest Neighbors (kNN).  
+- Modelo de ensamble (Random Forest o Gradient Boosting).  
+- Red Neuronal Profunda (DNN) con al menos 3 capas ocultas.  
+
+Los resultados se mostrarán en una **tabla comparativa** generada en Python, donde se evidencie el desempeño de cada modelo en `X_train`, `X_val` y `X_test`.  
+
+Además, se responderán las siguientes preguntas:  
+- ¿Cuál modelo tuvo mejor desempeño?  
+- ¿Alguno presentó overfitting o underfitting? ¿Cómo se detectó?  
+- ¿Cuál modelo se seleccionaría para producción y por qué?  
+
+---
+
+# 5. Prueba con muestra artificial
+
+En esta sección se generará una muestra artificial (un paciente ficticio con valores inventados) y se ingresará al modelo seleccionado.  
+
+Se debe responder:  
+- ¿El resultado de la predicción tiene sentido clínico?  
+- ¿Qué ocurriría si se modificaran una o más variables de la muestra (ejemplo: aumentar edad, empeorar calidad de sueño, etc.)?
 
 ---
 
@@ -60,3 +118,20 @@ Se trata de datos recolectados de pacientes en un entorno clínico supervisado.
 - El esquema tradicional depende de una sola partición, lo cual puede sesgar los resultados.  
 - K-Fold y LOOCV ofrecen métricas más estables y confiables, aunque a costa de mayor tiempo de cómputo.  
 - Para este proyecto, **K-Fold es la mejor opción** porque equilibra robustez y costo computacional.
+
+---
+
+# 📊 Conclusiones
+En esta sección se presentarán las conclusiones finales del proyecto, incluyendo:  
+- Hallazgos clave del análisis exploratorio.  
+- Justificación de las decisiones de preprocesamiento.  
+- Comparación de desempeño de los modelos.  
+- Elección del modelo final.  
+- Reflexión sobre la aplicabilidad de la solución en un contexto clínico.
+
+---
+
+# 📑 Referencias
+- Dataset de Alzheimer en Kaggle: https://www.kaggle.com/datasets/rabieelkharoua/alzheimers-disease-dataset  
+- Documentación oficial de scikit-learn: https://scikit-learn.org/stable/  
+- Documentación oficial de TensorFlow: https://www.tensorflow.org/  
