@@ -20,7 +20,7 @@ Esto lo convierte en un **problema de clasificación supervisada**, ya que la ta
   `Age`, `BMI`, `SystolicBP`, `DiastolicBP`, `CholesterolTotal`, `CholesterolLDL`, `CholesterolHDL`, `CholesterolTriglycerides`, `MMSE`, `FunctionalAssessment`.
 
 - **Categóricas nominales:**  
-  `Gender`, `Ethnicity`, `EducationLevel`, `DoctorInCharge`.
+  `Gender`, `Ethnicity`, `EducationLevel`, `DoctorInCharge` (esta no se tomó en cuenta, ya que es un dato sensible y no aportaba).
 
 - **Binarias (Sí/No o 0/1):**  
   `Smoking`, `AlcoholConsumption`, `PhysicalActivity`, `DietQuality`, `SleepQuality`, `FamilyHistoryAlzheimers`,  
