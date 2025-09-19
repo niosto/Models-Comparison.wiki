@@ -1,4 +1,4 @@
-# 📂 Introducción
+# Introducción
 Este proyecto utiliza el dataset de Alzheimer disponible en Kaggle, el cual contiene información clínica, demográfica y de estilo de vida de pacientes.  
 El objetivo es aplicar técnicas de Machine Learning y Deep Learning para predecir el diagnóstico del paciente a partir de sus características.  
 
@@ -121,7 +121,7 @@ Se debe responder:
 
 ---
 
-# 📊 Conclusiones
+# Conclusiones
 En esta sección se presentarán las conclusiones finales del proyecto, incluyendo:  
 - Hallazgos clave del análisis exploratorio.  
 - Justificación de las decisiones de preprocesamiento.  
@@ -131,7 +131,7 @@ En esta sección se presentarán las conclusiones finales del proyecto, incluyen
 
 ---
 
-# 📑 Referencias
+# Referencias
 - Dataset de Alzheimer en Kaggle: https://www.kaggle.com/datasets/rabieelkharoua/alzheimers-disease-dataset  
 - Documentación oficial de scikit-learn: https://scikit-learn.org/stable/  
 - Documentación oficial de TensorFlow: https://www.tensorflow.org/  
