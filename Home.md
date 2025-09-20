@@ -73,16 +73,18 @@ En esta sección se documentará el preprocesamiento aplicado:
 
 # 4. Entrenamiento de modelos
 
-Se entrenarán al menos **tres modelos diferentes**:  
+Se entrenaron **tres modelos diferentes**:  
 - k-Nearest Neighbors (kNN).  
 - Modelo de ensamble (Random Forest o Gradient Boosting).  
-- Red Neuronal Profunda (DNN) con al menos 3 capas ocultas.  
+- Red Neuronal Profunda (DNN)  
 
-Los resultados se mostrarán en una **tabla comparativa** generada en Python, donde se evidencie el desempeño de cada modelo en `X_train`, `X_val` y `X_test`.  
+Los resultados se mostrarán en una **tabla comparativa** generada en Python, donde se evidencia el desempeño de cada modelo en `X_train`, `X_val` y `X_test`.  
 
 Además, se responderán las siguientes preguntas:  
 - ¿Cuál modelo tuvo mejor desempeño?: el modelo con el mejor desempeño fue el random forest
-- ¿Alguno presentó overfitting o underfitting?: El KNN y DNN presentan underfitting, al analizar la matriz de confusión se ve como no lograron aprender  correctamente el conjunto de datos de entrenamiento, se han modificado parametros en diferentes pruebas pero la mejora del ambos modelos fue mínimo por lo que pueden estar ambos en un mínimo local que impide su mejora
+- ¿Alguno presentó overfitting o underfitting?: 
+- Ninguno de los modelos parece presentar overfitting o underfitting, los valores predecidos son consistentes en las validaciones, entrenamiento y testeo.
+- La red neuronal presenta menor aprendizaje de los datos de entrenamiento a pesar de reintentar con varias configuraciones de capas, seeds, neuronas, optimizacion y funciones de activación no se presentaron mejoras, posiblemente la función de error quedó en zona de un mínimo local
 - ¿Cuál modelo se seleccionaría para producción y por qué?: Random Forest, aparte de presentar un mejor desempeño, es un modelo que trabaja bien con este tipo de conjunto de datos
 
 ---
