@@ -46,14 +46,16 @@ Se trata de datos recolectados de pacientes en un entorno clínico supervisado.
 
 # 2. Análisis exploratorio de datos (EDA)
 
-En esta sección se realizara un análisis exploratorio de datos para entender mejor las características del dataset.  
+Análisis exploratorio de datos para entender mejor las características del dataset.  
  
 - Distribuciones de variables numéricas y categóricas.  
 - Estadísticos descriptivos (media, mediana, desviación estándar, etc.).  
 - Correlaciones entre variables.  
 - Relación entre variables predictoras y la variable objetivo (`Diagnosis`).  
 
----------
+---------+
+
+Analisis:
 
 https://github.com/niosto/Models-Comparison/blob/main/data_study.ipynb
 
@@ -123,7 +125,11 @@ Además, se responderán las siguientes preguntas:
 
 En esta sección se generará una muestra artificial (un paciente ficticio con valores inventados) y se ingresará al modelo seleccionado.  
 
+Vista de la muestra:
 https://github.com/niosto/Models-Comparison/blob/main/Dato_inventado.csv
+
+Modelo con muestra:
+https://github.com/niosto/Models-Comparison/blob/main/random_forest.ipynb
 
 Se debe responder:  
 - ¿El resultado de la predicción tiene sentido clínico?: 
