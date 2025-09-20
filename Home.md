@@ -78,9 +78,24 @@ Se entrenaron **tres modelos diferentes**:
 - Modelo de ensamble (Random Forest o Gradient Boosting).  
 - Red Neuronal Profunda (DNN)  
 
+### Comparaciones: ###
+
+------
+
 <img width="554" height="80" alt="image" src="https://github.com/user-attachments/assets/7c49b373-eace-420e-b81c-a7d785220c52" />
+
+------
+
+
 <img width="550" height="81" alt="image" src="https://github.com/user-attachments/assets/807ff242-aaa8-42c6-89ae-a2ad8849a432" />
+
+
+-----
+
+
 <img width="549" height="80" alt="image" src="https://github.com/user-attachments/assets/39491598-e996-4b2f-8a5e-d2bb2993993b" />
+
+-----
 
 
  
