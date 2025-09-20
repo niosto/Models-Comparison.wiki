@@ -80,7 +80,8 @@ Se entrenaron **tres modelos diferentes**:
 
 <img width="554" height="80" alt="image" src="https://github.com/user-attachments/assets/7c49b373-eace-420e-b81c-a7d785220c52" />
 <img width="550" height="81" alt="image" src="https://github.com/user-attachments/assets/807ff242-aaa8-42c6-89ae-a2ad8849a432" />
-<img width="507" height="89" alt="image" src="https://github.com/user-attachments/assets/b9754bfd-5f0d-4760-bd19-a71a328158f2" />
+<img width="516" height="89" alt="image" src="https://github.com/user-attachments/assets/59d0ea65-dbd2-4933-bbd8-8f002d1eb8c5" />
+
  
 
 Además, se responderán las siguientes preguntas:  
