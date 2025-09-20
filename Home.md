@@ -58,13 +58,11 @@ Cada gráfico debe ir acompañado de una interpretación clara que explique qué
 
 En esta sección se documentará el preprocesamiento aplicado:  
 
-- Manejo de valores nulos.  
-- Codificación de variables categóricas (One-Hot Encoding, Label Encoding, etc.).  
-- Normalización o estandarización de variables numéricas si aplica.  
-- Reducción de dimensionalidad si es necesaria (ej. PCA).  
-- Creación de un pipeline de preprocesamiento con scikit-learn.  
+<img width="1500" height="510" alt="Diagrama de Procesamiento" src="https://github.com/user-attachments/assets/68afd6a6-0f48-4a04-87b4-f1c05412a195" />
 
-Finalmente, se dividirán los datos en `X_train`, `X_val` y `X_test` en proporciones justificadas (ejemplo: 70/15/15).
+
+Se han eliminado columnas no relevantes como el codigo del doctor encargado
+Se dividieronn los datos en `X_train`, `X_val` y `X_test` en proporciones justificadas (ejemplo: 70/15/15).
 
 ---
 
