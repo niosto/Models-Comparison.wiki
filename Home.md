@@ -46,17 +46,19 @@ Se trata de datos recolectados de pacientes en un entorno clínico supervisado.
 
 # 2. Análisis exploratorio de datos (EDA)
 
-En esta sección se realizará un análisis exploratorio de datos para entender mejor las características del dataset.  
-
-Se deben incluir:  
+En esta sección se realizara un análisis exploratorio de datos para entender mejor las características del dataset.  
+ 
 - Distribuciones de variables numéricas y categóricas.  
 - Estadísticos descriptivos (media, mediana, desviación estándar, etc.).  
 - Correlaciones entre variables.  
 - Relación entre variables predictoras y la variable objetivo (`Diagnosis`).  
 
-Cada gráfico debe ir acompañado de una interpretación clara que explique qué información aporta al problema de Machine Learning.
+---------
 
----
+https://github.com/niosto/Models-Comparison/blob/main/data_study.ipynb
+
+-----------
+
 
 # 3. Procesamiento de datos
 
