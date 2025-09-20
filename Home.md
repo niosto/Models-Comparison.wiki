@@ -5,7 +5,7 @@ El objetivo es aplicar técnicas de Machine Learning y Deep Learning para predec
 ### Integrantes ###
 
 - Emanuel Quintero
-- Nicolas
+- Nicolas Ospina
 - Martin Valencia
 
 ---
