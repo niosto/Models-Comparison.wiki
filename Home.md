@@ -78,14 +78,21 @@ Se entrenaron **tres modelos diferentes**:
 - Modelo de ensamble (Random Forest o Gradient Boosting).  
 - Red Neuronal Profunda (DNN)  
 
-Los resultados se mostrarán en una **tabla comparativa** generada en Python, donde se evidencia el desempeño de cada modelo en `X_train`, `X_val` y `X_test`.  
+<img width="554" height="80" alt="image" src="https://github.com/user-attachments/assets/7c49b373-eace-420e-b81c-a7d785220c52" />
+<img width="550" height="81" alt="image" src="https://github.com/user-attachments/assets/807ff242-aaa8-42c6-89ae-a2ad8849a432" />
+<img width="507" height="89" alt="image" src="https://github.com/user-attachments/assets/b9754bfd-5f0d-4760-bd19-a71a328158f2" />
+ 
 
 Además, se responderán las siguientes preguntas:  
-- ¿Cuál modelo tuvo mejor desempeño?: el modelo con el mejor desempeño fue el random forest
+- ¿Cuál modelo tuvo mejor desempeño?:
+- el modelo con el mejor desempeño fue el random forest
+
 - ¿Alguno presentó overfitting o underfitting?: 
 - Ninguno de los modelos parece presentar overfitting o underfitting, los valores predecidos son consistentes en las validaciones, entrenamiento y testeo.
-- La red neuronal presenta menor aprendizaje de los datos de entrenamiento a pesar de reintentar con varias configuraciones de capas, seeds, neuronas, optimizacion y funciones de activación no se presentaron mejoras, posiblemente la función de error quedó en zona de un mínimo local
-- ¿Cuál modelo se seleccionaría para producción y por qué?: Random Forest, aparte de presentar un mejor desempeño, es un modelo que trabaja bien con este tipo de conjunto de datos
+- La red neuronal presenta menor aprendizaje de los datos de entrenamiento que a pesar de reintentar con varias configuraciones de capas, seeds, neuronas, optimizaciones y funciones de activación no se presentaron mejoras, posiblemente la función de error quedó en zona de un mínimo local
+
+- ¿Cuál modelo se seleccionaría para producción y por qué?: 
+- Random Forest, aparte de presentar un mejor desempeño, es un modelo que trabaja bien con este tipo de conjunto de datos
 
 ---
 
