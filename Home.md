@@ -61,8 +61,9 @@ En esta sección se documentará el preprocesamiento aplicado:
 <img width="1500" height="510" alt="Diagrama de Procesamiento" src="https://github.com/user-attachments/assets/68afd6a6-0f48-4a04-87b4-f1c05412a195" />
 
 
-Se han eliminado columnas no relevantes como el codigo del doctor encargado
-Se dividieronn los datos en `X_train`, `X_val` y `X_test` en proporciones justificadas (ejemplo: 70/15/15).
+- Se han eliminado columnas no relevantes como el codigo del doctor encargado
+-Se ha realizado un escalamiento para un procesamiento unánime
+- Se dividieronn los datos en `X_train`, `X_val` y `X_test` en proporciones justificadas (ejemplo: 70/15/15).
 
 ---
 
