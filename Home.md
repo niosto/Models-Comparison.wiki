@@ -116,14 +116,12 @@ https://github.com/niosto/Models-Comparison/blob/main/DNN.ipynb
 
 Además, se responderán las siguientes preguntas:  
 - ¿Cuál modelo tuvo mejor desempeño?:
-- el modelo con el mejor desempeño fue el random forest
+El modelo con el mejor desempeño fue el random forest
 
-- ¿Alguno presentó overfitting o underfitting?: 
-- Ninguno de los modelos parece presentar overfitting o underfitting, los valores predecidos son consistentes en las validaciones, entrenamiento y testeo.
-- La red neuronal presenta menor aprendizaje de los datos de entrenamiento que a pesar de reintentar con varias configuraciones de capas, seeds, neuronas, optimizaciones y funciones de activación no se presentaron mejoras, posiblemente la función de error quedó en zona de un mínimo local
+- ¿Alguno presentó overfitting o underfitting?: Ninguno de los modelos parece presentar overfitting o underfitting, los valores predecidos son consistentes en las validaciones, entrenamiento y testeo.
+La red neuronal presenta menor aprendizaje de los datos de entrenamiento que a pesar de reintentar con varias configuraciones de capas, seeds, neuronas, optimizaciones y funciones de activación no se presentaron mejoras, posiblemente la función de error quedó en zona de un mínimo local
 
-- ¿Cuál modelo se seleccionaría para producción y por qué?: 
-- Random Forest, aparte de presentar un mejor desempeño, es un modelo que trabaja bien con este tipo de conjunto de datos
+- ¿Cuál modelo se seleccionaría para producción y por qué?: Random Forest, aparte de presentar un mejor desempeño, es un modelo que trabaja bien con este tipo de conjunto de datos
 
 ---
 
@@ -139,9 +137,9 @@ https://github.com/niosto/Models-Comparison/blob/main/random_forest.ipynb
 
 Se debe responder:  
 - ¿El resultado de la predicción tiene sentido clínico?: 
-- Si ya que es un dato derivado del dataset original
+Sí, ya que, es un dato derivado de un conocido con diagnóstico de alzheimer-
 - ¿Qué ocurriría si se modificaran una o más variables de la muestra (ejemplo: aumentar edad, empeorar calidad de sueño, etc.)?:
-- Si se modificaran variables de este registro podríamos observar cuales son los pesos a los que los modelos están asignando mayor importancia en la predicción y saber por que tanto el KNN como el DNN tienden a tener un mayor error en los falsos positivos que no detectó con alzheimer pero si lo tenían.
+Si se modificaran variables de este registro podríamos observar cuales son los pesos a los que los modelos están asignando mayor importancia en la predicción y saber por que, tanto el KNN como el DNN, tienden a tener un mayor error en los falsos positivos.
 
 ---
 
