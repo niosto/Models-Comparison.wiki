@@ -64,7 +64,7 @@ https://github.com/niosto/Models-Comparison/blob/main/data_study.ipynb
 
 # 3. Procesamiento de datos
 
-En esta sección se documentará el preprocesamiento aplicado:  
+El preprocesamiento aplicado:  
 
 <img width="1500" height="510" alt="Diagrama de Procesamiento" src="https://github.com/user-attachments/assets/68afd6a6-0f48-4a04-87b4-f1c05412a195" />
 
