@@ -53,7 +53,7 @@ Análisis exploratorio de datos para entender mejor las características del dat
 - Correlaciones entre variables.  
 - Relación entre variables predictoras y la variable objetivo (`Diagnosis`).  
 
----------+
+---------
 
 Analisis:
 
@@ -78,9 +78,14 @@ En esta sección se documentará el preprocesamiento aplicado:
 # 4. Entrenamiento de modelos
 
 Se entrenaron **tres modelos diferentes**:  
-- k-Nearest Neighbors (kNN).  
-- Modelo de ensamble (Random Forest o Gradient Boosting).  
-- Red Neuronal Profunda (DNN)  
+- k-Nearest Neighbors (kNN). 
+https://github.com/niosto/Models-Comparison/blob/main/kNN.ipynb 
+
+- Random Forest.  
+https://github.com/niosto/Models-Comparison/blob/main/random_forest.ipynb
+
+- Red Neuronal Profunda (DNN) 
+https://github.com/niosto/Models-Comparison/blob/main/DNN.ipynb 
 
 ### Comparaciones: ###
 
