@@ -126,8 +126,10 @@ En esta sección se generará una muestra artificial (un paciente ficticio con v
 https://github.com/niosto/Models-Comparison/blob/main/Dato_inventado.csv
 
 Se debe responder:  
-- ¿El resultado de la predicción tiene sentido clínico?: Si ya que es un dato derivado del dataset original
-- ¿Qué ocurriría si se modificaran una o más variables de la muestra (ejemplo: aumentar edad, empeorar calidad de sueño, etc.)?: Si se modificaran variables de este registro podríamos observar cuales son los pesos a los que los modelos están asignando mayor importancia en la predicción y saber por que tanto el KNN como el DNN tienden a tener un mayor error en los falsos positivos que no detectó con alzheimer pero si lo tenían.
+- ¿El resultado de la predicción tiene sentido clínico?: 
+- Si ya que es un dato derivado del dataset original
+- ¿Qué ocurriría si se modificaran una o más variables de la muestra (ejemplo: aumentar edad, empeorar calidad de sueño, etc.)?:
+- Si se modificaran variables de este registro podríamos observar cuales son los pesos a los que los modelos están asignando mayor importancia en la predicción y saber por que tanto el KNN como el DNN tienden a tener un mayor error en los falsos positivos que no detectó con alzheimer pero si lo tenían.
 
 ---
 
