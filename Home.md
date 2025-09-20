@@ -70,6 +70,7 @@ El preprocesamiento aplicado:
 
 
 - Se han eliminado columnas no relevantes como el codigo del doctor encargado
+- Se han dividido los conjuntos de datos correspondientes
 - Se ha realizado un escalamiento para un procesamiento unánime
 - Se dividieronn los datos en `X_train`, `X_val` y `X_test` en proporciones justificadas 70/15/15. KNN y DNN
 
