@@ -81,9 +81,9 @@ Se entrenarán al menos **tres modelos diferentes**:
 Los resultados se mostrarán en una **tabla comparativa** generada en Python, donde se evidencie el desempeño de cada modelo en `X_train`, `X_val` y `X_test`.  
 
 Además, se responderán las siguientes preguntas:  
-- ¿Cuál modelo tuvo mejor desempeño?  
-- ¿Alguno presentó overfitting o underfitting? ¿Cómo se detectó?  
-- ¿Cuál modelo se seleccionaría para producción y por qué?  
+- ¿Cuál modelo tuvo mejor desempeño?: el modelo con el mejor desempeño fue el random forest
+- ¿Alguno presentó overfitting o underfitting?: El KNN y DNN presentan underfitting, al analizar la matriz de confusión se ve como no lograron aprender  correctamente el conjunto de datos de entrenamiento, se han modificado parametros en diferentes pruebas pero la mejora del ambos modelos fue mínimo por lo que pueden estar ambos en un mínimo local que impide su mejora
+- ¿Cuál modelo se seleccionaría para producción y por qué?: Random Forest, aparte de presentar un mejor desempeño, es un modelo que trabaja bien con este tipo de conjunto de datos
 
 ---
 
@@ -91,9 +91,12 @@ Además, se responderán las siguientes preguntas:
 
 En esta sección se generará una muestra artificial (un paciente ficticio con valores inventados) y se ingresará al modelo seleccionado.  
 
+,Unnamed: 0,age,gender,ethnicity,educationlevel,bmi,smoking,alcoholconsumption,physicalactivity,dietquality,sleepquality,familyhistoryalzheimers,cardiovasculardisease,diabetes,depression,headinjury,hypertension,systolicbp,diastolicbp,cholesteroltotal,cholesterolldl,cholesterolhdl,cholesteroltriglycerides,mmse,functionalassessment,memorycomplaints,behavioralproblems,adl,confusion,disorientation,personalitychanges,difficultycompletingtasks,forgetfulness
+0,0,83,1,3,1,17.2999112247256,0,8.67450517897097,6.35428175284772,9.6342748882568,4.32287396098328,2,1,0,0,0,0,103,96,24.2197192005782,52.482960636295694,8.12811110200269,20.5253746178279,4.03049087824088,5.1738909592282,1,0,37.8539871369124,0,0,0,0,1
+
 Se debe responder:  
-- ¿El resultado de la predicción tiene sentido clínico?  
-- ¿Qué ocurriría si se modificaran una o más variables de la muestra (ejemplo: aumentar edad, empeorar calidad de sueño, etc.)?
+- ¿El resultado de la predicción tiene sentido clínico?: Si ya que es un dato derivado del dataset original
+- ¿Qué ocurriría si se modificaran una o más variables de la muestra (ejemplo: aumentar edad, empeorar calidad de sueño, etc.)?: Si se modificaran variables de este registro podríamos observar cuales son los pesos a los que los modelos están asignando mayor importancia en la predicción y saber por que tanto el KNN como el DNN tienden a tener un mayor error en los falsos positivos que no detectó con alzheimer pero si lo tenían.
 
 ---
 
