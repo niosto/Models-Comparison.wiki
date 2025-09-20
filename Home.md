@@ -172,16 +172,6 @@ Se debe responder:
 
 ---
 
-# Conclusiones
-En esta sección se presentarán las conclusiones finales del proyecto, incluyendo:  
-- Hallazgos clave del análisis exploratorio.  
-- Justificación de las decisiones de preprocesamiento.  
-- Comparación de desempeño de los modelos.  
-- Elección del modelo final.  
-- Reflexión sobre la aplicabilidad de la solución en un contexto clínico.
-
----
-
 # Referencias
 - Dataset de Alzheimer en Kaggle: https://www.kaggle.com/datasets/rabieelkharoua/alzheimers-disease-dataset  
 - Documentación oficial de scikit-learn: https://scikit-learn.org/stable/  
