@@ -2,7 +2,11 @@
 Este proyecto utiliza el dataset de Alzheimer disponible en Kaggle, el cual contiene información clínica, demográfica y de estilo de vida de pacientes.  
 El objetivo es aplicar técnicas de Machine Learning y Deep Learning para predecir el diagnóstico del paciente a partir de sus características.  
 
-Se implementará un pipeline completo que incluye: análisis preliminar, exploración de datos, preprocesamiento, entrenamiento de modelos, validación y prueba con muestras artificiales.
+### Integrantes ###
+
+- Emanuel Quintero
+- Nicolas
+- Martin Valencia
 
 ---
 
