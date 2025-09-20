@@ -91,8 +91,7 @@ Además, se responderán las siguientes preguntas:
 
 En esta sección se generará una muestra artificial (un paciente ficticio con valores inventados) y se ingresará al modelo seleccionado.  
 
-,Unnamed: 0,age,gender,ethnicity,educationlevel,bmi,smoking,alcoholconsumption,physicalactivity,dietquality,sleepquality,familyhistoryalzheimers,cardiovasculardisease,diabetes,depression,headinjury,hypertension,systolicbp,diastolicbp,cholesteroltotal,cholesterolldl,cholesterolhdl,cholesteroltriglycerides,mmse,functionalassessment,memorycomplaints,behavioralproblems,adl,confusion,disorientation,personalitychanges,difficultycompletingtasks,forgetfulness
-0,0,83,1,3,1,17.2999112247256,0,8.67450517897097,6.35428175284772,9.6342748882568,4.32287396098328,2,1,0,0,0,0,103,96,24.2197192005782,52.482960636295694,8.12811110200269,20.5253746178279,4.03049087824088,5.1738909592282,1,0,37.8539871369124,0,0,0,0,1
+https://github.com/niosto/Models-Comparison/blob/main/Dato_inventado.csv
 
 Se debe responder:  
 - ¿El resultado de la predicción tiene sentido clínico?: Si ya que es un dato derivado del dataset original
