@@ -98,7 +98,11 @@ Se entrenaron **tres modelos diferentes**:
 -----
 
 
- 
+ https://github.com/niosto/Models-Comparison/blob/main/comparative_table.ipynb
+
+--------
+
+
 
 Además, se responderán las siguientes preguntas:  
 - ¿Cuál modelo tuvo mejor desempeño?:
